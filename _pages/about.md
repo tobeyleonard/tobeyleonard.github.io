@@ -114,7 +114,7 @@ Publication List
 
 - &nbsp; [__Direct visualization of light’s polarization and spectrum with a compass-like meta-device__](https://www.science.org/doi/10.1126/sciadv.aeh3126)<br/>
 &nbsp; Yifeng Xiong, Shaochen Fang, Haotian Xu, __Tianyue Li\*__, Xiangyu Ma, Hong Zhang, Ye Chen, Jinhui Chen, Yu Lei\*, C. T. Chan, and Fei Xu\* <br/>
-&nbsp; *Science Advances*, 12 (46), eaeh3126, 2026. In press <br/>
+&nbsp; *Science Advances*, 12 (46), eaeh3126, 2026. <br/>
 
 - &nbsp; [__Full-color 3D visualization with Janus metafiber__](https://doi.org/10.1038/s41467-026-74131-8)<br/>
 &nbsp; Haotian Xu†, __Tianyue Li†__, Haotian Ding, Shaochen Fang, Xiangyu Ma, Haojie Chen, Ye Chen, Yifeng Xiong, Shuming Wang, Fei Xu. <br/>
