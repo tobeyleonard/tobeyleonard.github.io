@@ -32,7 +32,7 @@ His research centers on Nanophotonics, focusing on the physical mechanisms in li
   <strong>Academic Service:</strong><br>
   Young Editorial Board Member, <a href="https://www.sciencedirect.com/journal/chip"><em>Chip</em></a><br>
   Young Editorial Board Member, <a href="https://www.sciencedirect.com/journal/ioptics"><em>iOptics</em></a><br>
-  Young Editorial Board Member (4th Cohort), <a href="https://m.researching.cn/aos_ol"><em>Acta Optica Sinica (Online)</em></a>
+  Young Editorial Board Member, <a href="https://m.researching.cn/aos_ol"><em>Acta Optica Sinica (Online)</em></a>
 </p>
 
 <p align="justify">
