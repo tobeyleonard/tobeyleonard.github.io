@@ -201,13 +201,34 @@ author_profile: true
 &nbsp;  *First Optics Frontier Conference* 11850, 1185004, 2021 
 <!-- &nbsp;  [*Conference-Paper*](../files/SPIE Conference.Multidimensional light field manipulation and applications based on optical metasurface.pdf)<br/>
 
+<!-- &nbsp;  [*Conference-Paper*](../files/SPIE Conference.Multidimensional light field manipulation and applications based on optical metasurface.pdf)<br/>
+ -->
+
+
+- &nbsp; [__Chromatic Dispersion Manipulation Based on Metalenses__](../files/AM.Chromatic Dispersion Manipulation Based on Metalenses.pdf)<br/>
+&nbsp; Wenbo Zang, Quan Yuan, Run Chen, Lin Li, __Tianyue Li__, Xiujuan Zou, Gaige Zheng, Zhuo Chen, Shuming Wang, Zhenlin Wang, Shining Zhu. <br/>
+&nbsp;  *Advanced Materials* 32 (27), 1904935, 2020 
+<!-- &nbsp;  [*Journal-Artice*](../files/AM.Chromatic Dispersion Manipulation Based on Metalenses.pdf)<br/>
+ -->
+
+
+- &nbsp; [__Imaging based on metalenses__](../files/Photonix. Imaging based on metalenses.pdf)<br/>
+&nbsp; Xiujuan Zou, Gaige Zheng, Quan Yuan, Wenbo Zang, Run Chen, __Tianyue Li__, Lin Li, Shuming Wang, Zhenlin Wang, Shining Zhu. <br/>
+&nbsp;  *PhotoniX* 1 (1), 1-24, 2020 
+<!-- &nbsp;  [*Journal-Artice*](../files/Photonix. Imaging based on metalenses.pdf)<br/>
+ -->
+
+
+- &nbsp; [__Chromatic dispersion manipulation based on metasurface devices in the mid-infrared region__](../files/COL.Chromatic dispersion manipulation based on metasurface devices in the mid-infrared region.pdf)<br/>
+&nbsp; Lin Li, Quan Yuan, Run Chen, Xiujuan Zou, Wenbo Zang, __Tianyue Li__, Gaige Zheng, Shuming Wang, Zhenlin Wang, Shining Zhu. <br/>
+&nbsp;  *Chinese Optics Letters* 18 (8), 082401, 2020 
+<!-- &nbsp;  [*Journal-Artice*](../files/COL.Chromatic dispersion manipulation based on metasurface devices in the mid-infrared region.pdf)<br/> -->
+
 
 - &nbsp; [__A measuring method for eccentricity of railway bridge line and thickness of ballast__](../files/railway.pdf)<br/>
 &nbsp;__Tianyue Li__, Zimo Cheng, Ziqian Chen, Yuanjun Li. <br/>
 &nbsp;  *Railway Engineering* 2018 (2), 134-137, 2018 (in Chinese) 
 <!-- &nbsp;  [*Journal-Artice*](../files/railway.pdf)<br/> -->
-
-
 
 
 - &nbsp; [__Automatic precise alignment of Sagnac interferometer__](../files/Automatic precise alignment of Sagnac interferome.pdf)<br/>
