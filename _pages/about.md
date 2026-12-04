@@ -97,8 +97,7 @@ Derivative Applications
 </div>
 <br/>
 
-Publication List
-======
+
 
 <!-- <img width="175" align="left" src="../images/multigrid.jpg"/> -->
 
