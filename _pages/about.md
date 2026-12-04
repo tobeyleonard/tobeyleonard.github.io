@@ -27,7 +27,7 @@ His research centers on Nanophotonics, focusing on the physical mechanisms in li
   <li><strong><a href="https://doi.org/10.1126/sciadv.aeh3126" target="_blank" rel="noopener noreferrer"><em>Science Advances</em> 12(46), eaeh3126 (2026)</a></strong></li>
   <li><strong><a href="https://doi.org/10.1038/s41467-026-74131-8" target="_blank" rel="noopener noreferrer"><em>Nature Communications</em> 17, 7303 (2026)</a></strong></li>
 </ul>
-<p><a href="/publications/"><strong>View full publication list →</strong></a></p>
+
 <h3>Editorial &amp; Call for Papers</h3>
 
 <p align="justify">
@@ -154,8 +154,6 @@ the subspace spanned by the joint handles. Artifacts e.g. self-intersection can 
 Our method is implemented via OpenGL shaders and has potential to be
 employed as a structural prototyping tool that facilitates model design and fabrication. </div>
 <img width="100%" src="../images/bb-bunny.jpg"/> -->
-
-
 
 Contact
 ======
