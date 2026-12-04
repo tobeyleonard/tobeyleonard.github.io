@@ -8,17 +8,22 @@ author_profile: true
 ## 2026
 
 - **Optical Manipulation Based on Metasurfaces**<br>
+ 9th Conference on Optical Tweezers and Applications, Changsha, China · 29 Nov 2026 · Invited talk
+
+- **Optical Manipulation Based on Metasurfaces**<br>
   PIERS 2026, Suzhou, China · 27 Jul 2026 · Invited talk
 
 - **Hybrid Optical Meta-devices for Multifunctional Applications**<br>
   The Chinese University of Hong Kong, Shenzhen, China · 25 May 2026 · Invited seminar
 
 ## 2025
+- **Metasurface-integrated Fiber Networks for Multifaceted Applications**<br>
+  PIERS 2025, Chiba, Japan · 07 Nov 2025 · Invited talk
 
 - **Configurable Topological Photonic Polycrystal Based on a Synthetic Hybrid Dimension**<br>
   PIERS 2025, Chiba, Japan · 07 Nov 2025 · Invited talk
 
-- **Computational Imaging based on Metasurfaces**<br>
+- **Configurable Topological Photonic Polycrystal Based on a Synthetic Hybrid Dimension**<br>
   CMMC 2025, Shenzhen, China · 15 May 2025 · Invited talk
 
 ## 2024
