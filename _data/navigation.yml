@@ -3,6 +3,15 @@ main:
   - title: "Publications"
     url: /publications/
 
+  - title: "Honors & Awards"
+    url: /honors-awards/
+
+  - title: "Talks & Presentations"
+    url: /presentations/
+
+  - title: "Research Outreach"
+    url: /research-outreach/
+
   # - title: "Talks"
   #   url: /talks/    
 
