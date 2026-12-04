@@ -16,8 +16,6 @@ Dr. Tianyue Li is currently a Research Fellow with the Department of Physics (Ph
 His research centers on Nanophotonics, focusing on the physical mechanisms in light-matter interactions, aiming to advance this field by exploring new frontiers in light-field manipulation, topological photonics, and optical force-induced manipulation. He is also actively developing versatile nano-devices for on-chip and fiber-based platforms, with applications in optical tweezers, optical communication, photonic waveguiding circuits, and multimodal sensing.
 </p>
 
-<p>His <a href="/honors-awards/">honors and awards</a> include the 2025 Early Career Award at the Sustainable Photonics Conference. He has given <a href="/presentations/">invited talks and conference presentations</a> at PIERS and META. His <a href="/research-outreach/">research outreach</a> includes coverage by Phys.org and Nanjing University News.</p>
-
 <h3>Selective publications</h3>
 
 <ul style="text-align: justify; list-style-type: disc; padding-left: 20px;">
